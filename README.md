@@ -1,2 +1,1 @@
-# GIS_studies
-My personal repository for GIS studies
+print("Hello, World")
